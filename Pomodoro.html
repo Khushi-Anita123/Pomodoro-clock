@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="Pomodoro.css"/>
+</head>
+<body>
+  <div id="body">
+    <!-- Timer Display -->
+    <div id="div1">
+      <span id="minute" class="time">25</span>
+      <span class="time">:</span>
+      <span id="second" class="time">00</span>
+    </div>
+
+    <!-- Session Label -->
+    <div id="heading">
+      <span id="session" class="sessionstyle">Session</span>
+      <span id="sessioncount" class="sessionstyle">1</span>
+    </div>
+
+    <!-- Session and Break Time Settings -->
+    <div id="timeperiod">
+      <div class="sessiontime">
+        <span>Session Time</span><br/>
+        <span id="sessionminute" class="size">25</span><span class="size"> Min</span><br/>
+        <button id="sessionplus" class="position">+</button>
+        <button id="sessionminus" class="position">-</button>
+      </div>
+
+      <div class="breaktime">
+        <span>Break Time</span><br/>
+        <span id="breakminute" class="size">05</span><span class="size"> Min</span><br/>
+        <button id="breakplus" class="position">+</button>
+        <button id="breakminus" class="position">-</button>
+      </div>
+    </div>
+
+    <hr/>
+
+    <!-- Control Buttons -->
+    <div id="buttonoperation">
+      <button class="start" id="butstyle">Start</button>
+      <button class="pause" id="butstyle" style="display:none;">Pause</button>
+      <button class="reset" id="butstyle">Reset</button>
+    </div>
+  </div>
+
+  <script src="Pomodoro.js"></script>
+</body>
+</html>
